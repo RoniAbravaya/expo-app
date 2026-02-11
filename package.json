@@ -17,7 +17,7 @@
     "@react-native-community/netinfo": "^11.4.1",
     "@react-navigation/bottom-tabs": "^7.2.0",
     "@react-navigation/native": "^7.0.15",
-    "axios": "^1.9.0",
+    "axios": "^1.13.5",
     "expo": "~53.0.9",
     "expo-auth-session": "~6.1.5",
     "expo-blur": "~14.1.4",
